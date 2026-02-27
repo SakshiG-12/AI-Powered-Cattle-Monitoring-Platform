@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+openpyxl
+aiofiles
+httpx

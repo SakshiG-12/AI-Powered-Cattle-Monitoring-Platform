@@ -1,0 +1,31 @@
+cattle_id,record_date,body_temperature,heart_rate,vaccination_status,disease_diagnosed,treatment_given,veterinarian_notes
+1,2025-09-01,38.5,72,Up to date,None,None,Healthy condition
+1,2025-09-02,38.3,70,Up to date,None,None,Normal vital signs
+1,2025-09-03,38.6,74,Up to date,None,None,Good health status
+2,2025-09-01,38.2,68,Up to date,None,None,Excellent condition
+2,2025-09-02,38.4,71,Up to date,None,None,Healthy and active
+2,2025-09-03,38.1,69,Up to date,None,None,Good overall health
+3,2025-09-01,38.7,75,Up to date,None,None,Normal parameters
+3,2025-09-02,38.5,73,Up to date,None,None,Healthy condition
+3,2025-09-03,38.8,76,Up to date,None,None,Good health status
+4,2025-09-01,38.3,70,Up to date,None,None,Excellent condition
+4,2025-09-02,38.6,74,Up to date,None,None,Healthy and active
+4,2025-09-03,38.4,72,Up to date,None,None,Good overall health
+5,2025-09-01,38.9,78,Up to date,None,None,Normal parameters
+5,2025-09-02,38.7,76,Up to date,None,None,Healthy condition
+5,2025-09-03,38.5,74,Up to date,None,None,Good health status
+6,2025-09-01,38.2,69,Up to date,None,None,Excellent condition
+6,2025-09-02,38.4,71,Up to date,None,None,Healthy and active
+6,2025-09-03,38.6,73,Up to date,None,None,Good overall health
+7,2025-09-01,38.1,67,Up to date,None,None,Normal parameters
+7,2025-09-02,38.3,69,Up to date,None,None,Healthy condition
+7,2025-09-03,38.5,71,Up to date,None,None,Good health status
+8,2025-09-01,38.4,72,Up to date,None,None,Excellent condition
+8,2025-09-02,38.6,74,Up to date,None,None,Healthy and active
+8,2025-09-03,38.3,70,Up to date,None,None,Good overall health
+9,2025-09-01,38.7,75,Up to date,None,None,Normal parameters
+9,2025-09-02,38.9,77,Up to date,None,None,Healthy condition
+9,2025-09-03,38.6,74,Up to date,None,None,Good health status
+10,2025-09-01,38.5,73,Up to date,None,None,Excellent condition
+10,2025-09-02,38.7,75,Up to date,None,None,Healthy and active
+10,2025-09-03,38.4,71,Up to date,None,None,Good overall health
